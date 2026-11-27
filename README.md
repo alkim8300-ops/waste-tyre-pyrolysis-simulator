@@ -65,6 +65,19 @@ GitHub Pages cannot publish from `/web`, only from `/` or `/docs`, so this repo 
 - `waste-tyre-pyrolysis-simulator.html`: the dashboard as a single self-contained file that opens by double-click or can be pasted into Gemini Canvas. Only Chart.js still loads from a CDN.
 - ---
 
+---
+
+## Author & Contact
+
+**Allan Kimosop Kipkemboi**, Nairobi, Kenya
+
+- LinkedIn: [allan-kipkemboi](https://www.linkedin.com/in/allan-kipkemboi-55bb81358/)
+- Portfolio: [alkim8300-ops.github.io/Portfolio](https://alkim8300-ops.github.io/Portfolio/)
+- Email: allankimm09@gmail.com
+
+Open to feedback, collaboration and interesting roles in AI and waste-to-energy and process design.
+
+---
 ## License, Copyright & Attribution
 
 © 2026 **Allan Kimosop Kipkemboi**. Released under the [MIT License](LICENSE).
